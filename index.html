@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101f25"><title>Ruta C# · Una aventura con Cody</title><link href="style.css" rel="stylesheet"><script defer src="bank.js"></script><script defer src="game.js"></script></head>
+<body><header><div class="brand"><span class="logo">C#</span><div><strong>Ruta C#</strong><small>Una aventura con Cody</small></div></div><button id="avatarButton" class="avatar-button" aria-label="Personalizar tu personaje">Tu personaje <span id="avatarIcon">◆</span></button></header>
+<main>
+<section class="map" aria-labelledby="mapTitle"><div class="sun"></div><div class="ridge far"></div><div class="ridge near"></div><div class="map-body"><div class="map-head"><div><div class="tag">EXPEDICIÓN DE CICLOS EN C#</div><h1 id="mapTitle">En ruta hacia la cima</h1></div><span class="score" id="mapScore">0 / 10 superados</span></div><ol class="trail" id="trail" aria-label="Ruta de diez retos"></ol></div></section>
+<div class="grid"><section id="panel" class="panel" aria-label="Reto actual"></section>
+<aside><div class="guide"><div class="bot" id="cody" aria-hidden="true"><i></i><b></b><span></span></div><div><strong>Cody</strong><p id="codyText" aria-live="polite">¡Ya está todo listo! Lee el programa y piensa qué hará antes de contestar.</p></div></div><section class="powers"><h2>Comodines</h2><button id="half"><b>½</b><span><strong>50/50</strong><small>Quita dos opciones incorrectas</small></span><em id="halfCount">1</em></button><button id="life"><b>♥</b><span><strong>Vida extra</strong><small>Reintenta una pregunta al fallar</small></span><em id="lifeCount">1</em></button><p id="powerNote" aria-live="polite"></p></section></aside></div>
+<footer>Práctica de C# · <span id="bankCount"></span> retos de código</footer>
+</main>
+<dialog id="avatars"><form method="dialog"><h2>Tu personaje</h2><p>Elige el color de tu explorador.</p><div id="avatarChoices"></div><button class="primary">Listo</button></form></dialog>
+</body></html>
+
+
